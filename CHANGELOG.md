@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026.11.30
+
+### What Changed
+- CLAUDE.md: the test-install step now builds the ISO from `kirotux-iso-hyprland-dms`, the template KiroTux edition;
+  the older ISO folder it named is gone.
+
+### Technical Details
+- Documentation only; the package is unchanged, so no rebuild.
+
+### Files Modified
+- CLAUDE.md
+
 ## 2026.11.03
 
 ### What Changed

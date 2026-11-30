@@ -19,7 +19,7 @@ Hyprland desktop config for the **KIROTUX Hyprland edition** (premium, private).
   ISO installs `kiro-hyprland` from the local `[kirotux-repo]`. The old skel-burn approach is
   gone — the ISO skel now carries only `.bashrc`.
 - After editing the config here: rebuild the package (run the recipe above), then build the ISO
-  via `kirotux-iso-hyprland/build-scripts/build-the-iso.sh` to test a fresh install.
+  via `kirotux-iso-hyprland-dms/build-scripts/build-the-iso.sh` to test a fresh install.
 - `kiro-hyprland` is listed (commented as a template) inside the `### >>> EDITION-BLOCK hyprland`
   block in `packages.x86_64`; `apply_editions()` uncomments it at build time because
   `build.conf` sets `editions="hyprland"`.
