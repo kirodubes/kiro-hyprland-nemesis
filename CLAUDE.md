@@ -1,5 +1,17 @@
 # kiro-hyprland — Claude project instructions
 
+**This is kiro-hyprland-nemesis, the testing twin of `~/KIRO/kiro-hyprland`** (cloned with full history from production `8767dc3`,
+2026-12-03). Package `kiro-hyprland-nemesis` (recipe `~/KIRO-PKG-BUILD-APPS/kiro-hyprland-nemesis`, flow `flow-kiro-hyprland-nemesis`,
+nemesis_repo) provides/conflicts `kiro-hyprland`: an opt-in swap, never on an ISO list. Every change to this edition is
+tested here first (Erik, 2026-12-03: a `-nemesis` twin for every tiling WM). **Hold:** nothing goes to production
+until Erik promotes all KiroTux ISOs at once, after considerable testing.
+
+**Sync production → twin before every flow:** `git fetch production && git merge production/main` (remote
+`production` = `~/KIRO/kiro-hyprland`). **Differs from production:** the session wrapper calls `kiro-seed-config`
+(.config/kiro-hyprland .config/waybar) so a user without the config folder still gets it (study: Kiro-HQ
+`STUDIES/TWM-CONFIG-FOLDER-STUDY.md`). **Break test** every round:
+`~/.bin/kirotux-break-test.sh --host <box-ip> kiro-hyprland-nemesis`.
+
 ## Overview
 Hyprland desktop config for the **KIROTUX Hyprland edition** (premium, private).
 

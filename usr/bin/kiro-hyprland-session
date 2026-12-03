@@ -11,4 +11,9 @@
 #   it is launched without it. `-e -D Hyprland` keeps XDG_CURRENT_DESKTOP=Hyprland
 #   so the portals still pick the Hyprland backend.
 
+# A user made before this edition was installed has no config folder, and Hyprland refuses a --config path that
+# does not exist: the login fell back to the greeter. kiro-seed-config (kiro-system-files) copies the folder from
+# /etc/skel when it is missing; guarded, since this package does not depend on kiro-system-files.
+[ -x /usr/local/bin/kiro-seed-config ] && /usr/local/bin/kiro-seed-config .config/kiro-hyprland .config/waybar || true
+
 exec uwsm start -e -D Hyprland -- start-hyprland -- --config "$HOME/.config/kiro-hyprland/hyprland.lua" "$@"
